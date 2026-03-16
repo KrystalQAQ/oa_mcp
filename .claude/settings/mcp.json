@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "oa-system": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "E:/oa/pyproject",
+        "run",
+        "oa-mcp",
+        "YOUR_ACTUAL_USERNAME",
+        "YOUR_ACTUAL_PASSWORD"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "check_login_status",
+        "query_projects",
+        "query_daily_reports",
+        "query_leaves"
+      ]
+    }
+  }
+}

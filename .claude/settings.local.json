@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__chrome-devtools__new_page",
+      "mcp__chrome-devtools__list_pages",
+      "mcp__chrome-devtools__take_snapshot",
+      "mcp__chrome-devtools__take_screenshot",
+      "mcp__chrome-devtools__click",
+      "mcp__chrome-devtools__list_network_requests",
+      "mcp__chrome-devtools__get_network_request",
+      "mcp__chrome-devtools__fill",
+      "Bash(cd E:\\\\oa\\\\pyproject && uv pip install -e .)",
+      "Bash(cd /e/oa/pyproject && uv pip install -e .)",
+      "Bash(cd /e/oa/pyproject && pip install -e .)",
+      "Bash(python test_mcp.py)",
+      "Bash(cd E:\\\\oa\\\\pyproject && python -m py_compile oa_mcp/server.py)",
+      "Bash(cd /e/oa/pyproject && python -m py_compile oa_mcp/server.py)",
+      "Bash(uv run:*)",
+      "Bash(python -m py_compile oa_mcp/server.py)"
+    ]
+  }
+}
